@@ -2,7 +2,7 @@
 
 #add to /lib/security
 
-source ~/genai/localqa/src/venv/bin/activate
+source ~/project//bin/activate
 
 
 sudo rm ~/genai/capture.jpg
@@ -19,7 +19,7 @@ echo "--- Method 1: Using grep and an if statement ---"
 
 
 
-if  python3 /lib/security/far.py | grep -q "TRUE"; then
+if  python3 /etc/security/face_verify.py | grep -q "TRUE"; then
     echo "test"
     exit 0
 else

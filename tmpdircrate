@@ -1,0 +1,1 @@
+mkdir -p temp_dl && TMPDIR=$(pwd)/temp_dl ./bin/pip install torch && rm -rf temp_dl
